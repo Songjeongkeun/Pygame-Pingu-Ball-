@@ -1,0 +1,278 @@
+{
+  "tutorial": 2,
+  "title": "2 점프 블록",
+  "coordinate_system": "logical pixels; top-left origin; x right, y down",
+  "world_size": [
+    2100,
+    900
+  ],
+  "source_world_size": [
+    1600,
+    900
+  ],
+  "ui_translation_x": 250.0,
+  "spawn": [
+    538.0,
+    594.0
+  ],
+  "goal": [
+    1530.0,
+    256,
+    64,
+    64
+  ],
+  "time_limit": 180.0,
+  "platforms": [
+    {
+      "id": "start-0",
+      "kind": "normal",
+      "rect": [
+        442.0,
+        704,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "start-1",
+      "kind": "normal",
+      "rect": [
+        506.0,
+        704,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "start-2",
+      "kind": "normal",
+      "rect": [
+        570.0,
+        704,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "start-3",
+      "kind": "normal",
+      "rect": [
+        634.0,
+        704,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "spring-1-0",
+      "kind": "spring",
+      "rect": [
+        698.0,
+        704,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "middle-0",
+      "kind": "normal",
+      "rect": [
+        826.0,
+        576,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "middle-1",
+      "kind": "normal",
+      "rect": [
+        890.0,
+        576,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "middle-2",
+      "kind": "normal",
+      "rect": [
+        954.0,
+        576,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "spring-2-0",
+      "kind": "spring",
+      "rect": [
+        1018.0,
+        576,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "upper-0",
+      "kind": "normal",
+      "rect": [
+        1146.0,
+        448,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "upper-1",
+      "kind": "normal",
+      "rect": [
+        1210.0,
+        448,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "spring-3-0",
+      "kind": "spring",
+      "rect": [
+        1274.0,
+        448,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "finish-0",
+      "kind": "normal",
+      "rect": [
+        1402.0,
+        320,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "finish-1",
+      "kind": "normal",
+      "rect": [
+        1466.0,
+        320,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "finish-2",
+      "kind": "normal",
+      "rect": [
+        1530.0,
+        320,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "finish-3",
+      "kind": "normal",
+      "rect": [
+        1594.0,
+        320,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "right-wall-0-0",
+      "kind": "normal",
+      "rect": [
+        1594.0,
+        192,
+        64.0,
+        64.0
+      ]
+    },
+    {
+      "id": "right-wall-1-0",
+      "kind": "normal",
+      "rect": [
+        1594.0,
+        256,
+        64.0,
+        64.0
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "jump-1",
+      "source_id": "spring-1-0",
+      "target_ids": [
+        "middle-0",
+        "middle-1",
+        "middle-2",
+        "spring-2-0"
+      ],
+      "source_rect": [
+        698.0,
+        704,
+        64.0,
+        64.0
+      ],
+      "target_rect": [
+        826.0,
+        576,
+        256.0,
+        64.0
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "jump-2",
+      "source_id": "spring-2-0",
+      "target_ids": [
+        "upper-0",
+        "upper-1",
+        "spring-3-0"
+      ],
+      "source_rect": [
+        1018.0,
+        576,
+        64.0,
+        64.0
+      ],
+      "target_rect": [
+        1146.0,
+        448,
+        192.0,
+        64.0
+      ],
+      "source_ids": []
+    },
+    {
+      "id": "jump-3",
+      "source_id": "spring-3-0",
+      "target_ids": [
+        "finish-0",
+        "finish-1",
+        "finish-2",
+        "finish-3"
+      ],
+      "source_rect": [
+        1274.0,
+        448,
+        64.0,
+        64.0
+      ],
+      "target_rect": [
+        1402.0,
+        320,
+        256.0,
+        64.0
+      ],
+      "source_ids": []
+    }
+  ],
+  "section_rule": "spring top landing followed directly by a top landing on the next connected deck; once per section per episode"
+}
