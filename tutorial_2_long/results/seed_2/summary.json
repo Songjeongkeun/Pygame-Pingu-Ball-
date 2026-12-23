@@ -1,0 +1,196 @@
+{
+  "selected": "best_success",
+  "candidates": [
+    {
+      "name": "best_success",
+      "sha256": "a5922e7d34df9781596cd852f67c2c8e96e0ce52746bb5d83469ab84e84f2fa1",
+      "validation": {
+        "episodes": 50,
+        "seed": 3510002,
+        "mode": "sampled",
+        "successes": 50,
+        "success_rate": 1.0,
+        "spring_landing_rate": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "crossing_rate": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_milestones": 3.0,
+        "mean_seconds": 6.116373354367384,
+        "mean_success_seconds": 6.116373354367384,
+        "mean_team_return": 130.0,
+        "failures": {},
+        "failure_positions": [],
+        "mean_entropy": 0.08619089220793197,
+        "action_counts": [
+          127,
+          230,
+          2743
+        ]
+      },
+      "score": [
+        1.0,
+        3.0,
+        -6.116373354367384
+      ]
+    },
+    {
+      "name": "latest",
+      "sha256": "90c5ee0648be6b90cb1b61599982f18f52debcd7b18732f92c10b9a5b547414d",
+      "validation": {
+        "episodes": 50,
+        "seed": 3510002,
+        "mode": "sampled",
+        "successes": 50,
+        "success_rate": 1.0,
+        "spring_landing_rate": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "crossing_rate": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_milestones": 3.0,
+        "mean_seconds": 6.24984985379362,
+        "mean_success_seconds": 6.24984985379362,
+        "mean_team_return": 130.0,
+        "failures": {},
+        "failure_positions": [],
+        "mean_entropy": 0.1710884381294181,
+        "action_counts": [
+          103,
+          531,
+          2530
+        ]
+      },
+      "score": [
+        1.0,
+        3.0,
+        -6.24984985379362
+      ]
+    }
+  ],
+  "final_test": {
+    "episodes": 100,
+    "seed": 910002,
+    "mode": "sampled",
+    "successes": 100,
+    "success_rate": 1.0,
+    "spring_landing_rate": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "crossing_rate": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_milestones": 3.0,
+    "mean_seconds": 6.1160388092523235,
+    "mean_success_seconds": 6.1160388092523235,
+    "mean_team_return": 130.0,
+    "failures": {},
+    "failure_positions": [],
+    "mean_entropy": 0.08709692068931256,
+    "action_counts": [
+      243,
+      483,
+      5474
+    ]
+  },
+  "greedy_diagnostic": {
+    "episodes": 1,
+    "seed": 1910002,
+    "mode": "greedy",
+    "successes": 1,
+    "success_rate": 1.0,
+    "spring_landing_rate": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "crossing_rate": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_milestones": 3.0,
+    "mean_seconds": 6.1160391910042105,
+    "mean_success_seconds": 6.1160391910042105,
+    "mean_team_return": 130.0,
+    "failures": {},
+    "failure_positions": [],
+    "mean_entropy": 0.09017895388176604,
+    "action_counts": [
+      2,
+      4,
+      56
+    ]
+  },
+  "decisions": 2024918,
+  "physics_ticks": 24000128,
+  "simulated_hours": 55.555851851851855,
+  "episodes": 33246,
+  "training_successes": 23371,
+  "elapsed_seconds": 2368.8426916999742,
+  "final_test_used_for_selection": false,
+  "sources_after": {
+    "pingu_ball/__init__.py": "62a70e242b3b7f2906d749fbf4c47aad194f250662375897501cbad8bed498c7",
+    "pingu_ball/app.py": "a6aebb89c435b9abf62c9d1cc3af695e933d903930985c51a09c4e73965d8513",
+    "pingu_ball/campaign.py": "39dffde8103c96b14cf731b7f8f3c20b3d67846c0919a04d1c54ad9bde887591",
+    "pingu_ball/config.py": "d945f7c93b9298facaf1083c06cdb9966339a606e853e7100983bf485f56439c",
+    "pingu_ball/engine.py": "3ba8d58df0dd9124ee38b962c5329a42abbf8d131d46e1e523792795fef766d1",
+    "pingu_ball/environment.py": "683daec6a72096fa6a65fbdf484545831791d46df87ebf10da11e1aa9e34ffbd",
+    "pingu_ball/geometry.py": "f9e6b225951e03e1a2b4f4292ef85fc442fb1f8fe9811c63b395906c502cd1b9",
+    "pingu_ball/ice_ui.py": "8163b69b57cea78ad06f1c758848e3e0c32c208eafb68cd33f0822fe53140825",
+    "pingu_ball/levels.py": "dad99456a1e89f695390ad7a1247c7b0d353ab51b25be7266f94ac7af21762f7",
+    "pingu_ball/movement.py": "bffdcbe83bce2600dfafffca19b82fb773062bfc49069ceefeb1bb5293184f2c",
+    "pingu_ball/playfield.py": "2449562e10cc58b21f4f54b6419b13d7d742cdba937e404429bf4b04c30d9167",
+    "pingu_ball/rl_maps.py": "db662460400d125b032691730fd92c3c84a7ba67c70212cb44ec49a86563c8f1",
+    "pingu_ball/route_driver.py": "19ccfe1b310c5568e86ba88855418f34f63fd5394369c018b20ab968378b226c",
+    "pingu_ball/skin.py": "23e94eb889618bb361d59adfe9e17a07d70bb7e3c91346f27fad8b65d0b2e672",
+    "pingu_ball/special_draw.py": "2124cfe1f9baf26bcba0b29ca236f29b99c9e11607d5e8bc0d4fdda0415a5a34",
+    "pingu_ball/special_lab.py": "6618c8d8eaa3521249fadcbf9bfd45f8b20656197ab740fbd2e299981a18bd04",
+    "pingu_ball/specials.py": "9585b08501b574234109ec1818255bb4f0c90ba921fc87f402ab4a6c2ece6966",
+    "pingu_ball/storage.py": "d162f96958978c11024fb1665bf2a0f52b42eef2fac1bf3135c6d59588fcef7f",
+    "pingu_ball/validate.py": "6fd62d31290287b3ccf6a10a60e74630c88df9e0a1355218980c03342c9c82f8",
+    "rl/__init__.py": "73382e78aff2f10e9664cda1612f8f082f1d89fc711f044d611b716d7a816d46",
+    "rl/all_tutorial_env.py": "280d8cd4319c6d44fca9a8417437a7aac690ec40629957beca26ee52240259f4",
+    "rl/five_env.py": "9134e8f0f083008f690a742cffd39d3bd613c8c77cdd4c8009380ab5abecaa53",
+    "rl/five_models.py": "69cfea2d70291168497067624ad1f7accc290e3623b21608bd205f8f77a9c5fc",
+    "rl/five_report.py": "517d043836ee5aaa2ded49515ac17c3ce8627f5a558da6f52468b860b5fefd5c",
+    "rl/five_train.py": "70977661de9955cdf9dc1eea25ca99f560b25a9d15b091dfea0732e7c35958c3",
+    "rl/five_watch.py": "dabdb09679a7f03e870122ae9d0fb39268009ef6b980cffe3488e7d789c363dd",
+    "rl/map_input_env.py": "5fff3f8a4223f3bd57589d3a3770058db050e828396d02f0644d791c322dba54",
+    "rl/milestone_env.py": "022e9d165178f2eb1140ebfbd30067f6a2d2674510df3bbf4e233e514f4f425e",
+    "rl/milestone_finish.py": "9e28baf2baea584dc3476ed6cf52733dda75eaf82b3b5f7097e2ef7fbb38a6ca",
+    "rl/milestone_map.py": "295f90abf26b9c69ac8079b9292d5d897d9c047d5cf70f1994210b897d3af74c",
+    "rl/milestone_models.py": "6803ca139afd5bba6484a4b7efd56428efc1aa950cea00bdd365d95bc6716686",
+    "rl/milestone_play.py": "e102fe6d7421bfa9418ca5618dc5958c06e69a7552ba03154596e903a4664c4c",
+    "rl/milestone_prevalidate.py": "358374546edcdff3b35eacc061cb7c0ba06a53046823c9c49ec97817fde938e7",
+    "rl/milestone_report.py": "e12fdebc97194441a2ecd22e9cc4456f09f89c7b2f73bda44bafecc22cbd7d6a",
+    "rl/milestone_train.py": "ac2309b95d3ce32d67844d517657c3d0a5c735589a78580871a434e75c866335",
+    "rl/milestone_watch.py": "3bfd83c804930a53bf088e4c20d88074be8e64be6fcd5bdd51e13858d4e4d0ba",
+    "rl/recovery_report.py": "5ccfd6143ac0f4725a065ee0e6eee847b745c25157d5b607e723da583d86b093",
+    "rl/recovery_train.py": "6c2c3e30d92a514d2de230711e03b01956de83b2a50cca819064520d9c42b892",
+    "rl/recovery_watch.py": "94220915a59b0802b7d9b8dfd8cd3696db9867841383b12316dcb6362d422e5e",
+    "tutorial_2_long/__init__.py": "85a4e2ffc8d21bdaaa6c0f55b19d11a987fc45ee1ad21a42e20cc350f2890a18",
+    "tutorial_2_long/__main__.py": "f29d58b1543be07ef6c87acccd700abd28c1fc743221d6b7078fb3349d8cfaf9",
+    "tutorial_2_long/env.py": "db18095ee051af2e3fcb63a0b095f1278fa157f73883197ac2484a42599582e9",
+    "tutorial_2_long/train.py": "a5866b26c0bcc0495c40ee04ff00e5c5a9f50942fe6a4a66bfb1f68562ef0dae",
+    "tutorial_4/__init__.py": "7ae7f675eebbc204f70dc6f04f23265703b4b12ac24211a76c257b9a13f6e5a2",
+    "tutorial_4/__main__.py": "75630e1afc47427d88e3e2c850434e837213c4b2758a85b0eb0c5fcb2fcd5312",
+    "tutorial_4/env.py": "30f7d4a13175719119ddd7f37f95eeb8653e36ff30135dee78288a4912c594c5",
+    "tutorial_4/train.py": "81caaed1ef61994f2fc1cc785b91ed75002c328620bab17b803148fda92dea4c",
+    "tutorial_4/vec.py": "f7b715d82017373bb0961ced3ad4eec98d79b80dc42ab69b24c58257a31f37a1"
+  }
+}

@@ -1,0 +1,1278 @@
+[
+  {
+    "decisions": 0,
+    "physics_ticks": 0,
+    "simulated_hours": 0.0,
+    "episodes": 0,
+    "training_successes": 0,
+    "recent_train_success": 0.0,
+    "entropy_coefficient": 0.03,
+    "learning_rate": 0.0003,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 0,
+      "success_rate": 0.0,
+      "spring_landing_rate": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "crossing_rate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_milestones": 0.0,
+      "mean_seconds": 13.69404121584484,
+      "mean_success_seconds": null,
+      "mean_team_return": -25.0,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 20
+      },
+      "mean_entropy": 1.0986123085021973,
+      "action_counts": [
+        879,
+        884,
+        985
+      ]
+    },
+    "diagnostics": {},
+    "elapsed_seconds": 10.68822450004518
+  },
+  {
+    "decisions": 86016,
+    "physics_ticks": 1007501,
+    "simulated_hours": 2.332178240740741,
+    "episodes": 2843,
+    "training_successes": 0,
+    "recent_train_success": 0.0,
+    "entropy_coefficient": 0.03,
+    "learning_rate": 0.00028866561375,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 0,
+      "success_rate": 0.0,
+      "spring_landing_rate": [
+        0.85,
+        0.0,
+        0.0
+      ],
+      "crossing_rate": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "mean_milestones": 0.1,
+      "mean_seconds": 12.902123002829622,
+      "mean_success_seconds": null,
+      "mean_team_return": -24.0,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 20
+      },
+      "mean_entropy": 1.0935625073714454,
+      "action_counts": [
+        800,
+        785,
+        1003
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00028914693374999995,
+      "train/entropy_loss": -1.0821201154163906,
+      "train/policy_gradient_loss": -0.0020190011443836347,
+      "train/value_loss": 0.0005005615937989205,
+      "train/approx_kl": 0.00799345038831234,
+      "train/clip_fraction": 0.023325892857142858,
+      "train/loss": -0.029337961226701736,
+      "train/explained_variance": -0.22054553031921387,
+      "train/n_updates": 120.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 153.5872013999615
+  },
+  {
+    "decisions": 172032,
+    "physics_ticks": 2033104,
+    "simulated_hours": 4.706259259259259,
+    "episodes": 3810,
+    "training_successes": 260,
+    "recent_train_success": 0.8,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00027712757999999996,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 16,
+      "success_rate": 0.8,
+      "spring_landing_rate": [
+        0.95,
+        0.85,
+        0.8
+      ],
+      "crossing_rate": [
+        0.9,
+        0.8,
+        0.8
+      ],
+      "mean_milestones": 2.5,
+      "mean_seconds": 8.041309440047794,
+      "mean_success_seconds": 8.872288555814915,
+      "mean_team_return": 100.0,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 4
+      },
+      "mean_entropy": 0.7000788824559359,
+      "action_counts": [
+        151,
+        421,
+        1052
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00027760822499999996,
+      "train/entropy_loss": -0.7978065899440221,
+      "train/policy_gradient_loss": -0.001906976808926889,
+      "train/value_loss": 0.06155275766338621,
+      "train/approx_kl": 0.008169987238943577,
+      "train/clip_fraction": 0.05128348214285714,
+      "train/loss": 0.03024795465171337,
+      "train/explained_variance": 0.126018226146698,
+      "train/n_updates": 240.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 291.4498366001062
+  },
+  {
+    "decisions": 254464,
+    "physics_ticks": 3015366,
+    "simulated_hours": 6.980013888888888,
+    "episodes": 4559,
+    "training_successes": 967,
+    "recent_train_success": 0.97,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0002660771325,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 16,
+      "success_rate": 0.8,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 13.651813296769339,
+      "mean_success_seconds": 13.733980014490713,
+      "mean_team_return": 105.0,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 4
+      },
+      "mean_entropy": 0.7934939618007391,
+      "action_counts": [
+        527,
+        765,
+        1454
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00026655840749999996,
+      "train/entropy_loss": -0.8147867781775339,
+      "train/policy_gradient_loss": -0.0006741527734058244,
+      "train/value_loss": 0.009955356389816318,
+      "train/approx_kl": 0.004682471510022879,
+      "train/clip_fraction": 0.04799107142857143,
+      "train/loss": -0.0025550611317157745,
+      "train/explained_variance": 0.4003826379776001,
+      "train/n_updates": 355.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 427.464543600101
+  },
+  {
+    "decisions": 336896,
+    "physics_ticks": 4002965,
+    "simulated_hours": 9.266122685185184,
+    "episodes": 4742,
+    "training_successes": 1122,
+    "recent_train_success": 0.81,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00025496664375,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 19,
+      "success_rate": 0.95,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        0.95
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        0.95
+      ],
+      "mean_milestones": 2.95,
+      "mean_seconds": 33.92883521609003,
+      "mean_success_seconds": 33.25814421575208,
+      "mean_team_return": 123.25,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 1
+      },
+      "mean_entropy": 0.8257578565370509,
+      "action_counts": [
+        1949,
+        1858,
+        2995
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00025544812125,
+      "train/entropy_loss": -0.7103149890899658,
+      "train/policy_gradient_loss": -0.0021983730739780836,
+      "train/value_loss": 0.013956567458808421,
+      "train/approx_kl": 0.00839000754058361,
+      "train/clip_fraction": 0.14174107142857142,
+      "train/loss": -0.0076255700550973415,
+      "train/explained_variance": 0.33357107639312744,
+      "train/n_updates": 470.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 576.631012900034
+  },
+  {
+    "decisions": 422912,
+    "physics_ticks": 5027224,
+    "simulated_hours": 11.637092592592593,
+    "episodes": 5555,
+    "training_successes": 1915,
+    "recent_train_success": 0.98,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00024344373,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 19,
+      "success_rate": 0.95,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        0.95
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        0.95
+      ],
+      "mean_milestones": 2.95,
+      "mean_seconds": 8.008835148571524,
+      "mean_success_seconds": 8.058144150109708,
+      "mean_team_return": 123.25,
+      "failures": {
+        "얼음 바다로 떨어졌어요": 1
+      },
+      "mean_entropy": 0.4840340497978354,
+      "action_counts": [
+        162,
+        281,
+        1175
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00024392284499999997,
+      "train/entropy_loss": -0.5093567848205567,
+      "train/policy_gradient_loss": -0.0036790486724515045,
+      "train/value_loss": 0.0003572787291237286,
+      "train/approx_kl": 0.006168415304273367,
+      "train/clip_fraction": 0.09938616071428572,
+      "train/loss": -0.010576344095170498,
+      "train/explained_variance": 0.9343752861022949,
+      "train/n_updates": 590.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 710.45190059999
+  },
+  {
+    "decisions": 505344,
+    "physics_ticks": 6005557,
+    "simulated_hours": 13.901752314814814,
+    "episodes": 6663,
+    "training_successes": 2978,
+    "recent_train_success": 0.97,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00023243748375,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 7.871995981270777,
+      "mean_success_seconds": 7.871995981270777,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.4849136764661302,
+      "action_counts": [
+        146,
+        289,
+        1156
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.000232915935,
+      "train/entropy_loss": -0.45222836647714887,
+      "train/policy_gradient_loss": -0.001151439653975623,
+      "train/value_loss": 0.007518257264746353,
+      "train/approx_kl": 0.005033818539232016,
+      "train/clip_fraction": 0.041294642857142856,
+      "train/loss": -0.0001508815330453217,
+      "train/explained_variance": 0.5350061655044556,
+      "train/n_updates": 705.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 844.4630979001522
+  },
+  {
+    "decisions": 591360,
+    "physics_ticks": 7025447,
+    "simulated_hours": 16.2626087962963,
+    "episodes": 7897,
+    "training_successes": 4200,
+    "recent_train_success": 0.98,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00022096372124999998,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.342162049091561,
+      "mean_success_seconds": 6.342162049091561,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.2943858897701225,
+      "action_counts": [
+        54,
+        164,
+        1067
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00022144112625,
+      "train/entropy_loss": -0.2849979545388903,
+      "train/policy_gradient_loss": -0.003520130046776363,
+      "train/value_loss": 0.02208058104983398,
+      "train/approx_kl": 0.010497445240616798,
+      "train/clip_fraction": 0.049497767857142855,
+      "train/loss": 0.005967618431895971,
+      "train/explained_variance": 0.3739415407180786,
+      "train/n_updates": 825.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 984.754817500012
+  },
+  {
+    "decisions": 673792,
+    "physics_ticks": 8002664,
+    "simulated_hours": 18.524685185185184,
+    "episodes": 9120,
+    "training_successes": 5403,
+    "recent_train_success": 0.99,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00020997002999999999,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.810916094302554,
+      "mean_success_seconds": 6.810916094302554,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.39962157424733974,
+      "action_counts": [
+        85,
+        204,
+        1089
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00021044798625,
+      "train/entropy_loss": -0.36997693862233844,
+      "train/policy_gradient_loss": -0.0035482761317065783,
+      "train/value_loss": 0.010683357542646783,
+      "train/approx_kl": 0.007774911355227232,
+      "train/clip_fraction": 0.037890625,
+      "train/loss": -0.0010616458021104336,
+      "train/explained_variance": 0.5377341508865356,
+      "train/n_updates": 940.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1117.319732800126
+  },
+  {
+    "decisions": 759808,
+    "physics_ticks": 9023063,
+    "simulated_hours": 20.886719907407407,
+    "episodes": 10335,
+    "training_successes": 6599,
+    "recent_train_success": 0.97,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00019849054125,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 7.422070406423129,
+      "mean_success_seconds": 7.422070406423129,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.46912561641692085,
+      "action_counts": [
+        103,
+        295,
+        1103
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.0001989688125,
+      "train/entropy_loss": -0.43294406958988735,
+      "train/policy_gradient_loss": -0.0028357951236622674,
+      "train/value_loss": 0.010693564106311117,
+      "train/approx_kl": 0.003909839782863855,
+      "train/clip_fraction": 0.022488839285714286,
+      "train/loss": 0.0035747012589126825,
+      "train/explained_variance": 0.5682885646820068,
+      "train/n_updates": 1060.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1257.533235500101
+  },
+  {
+    "decisions": 842240,
+    "physics_ticks": 10001639,
+    "simulated_hours": 23.15194212962963,
+    "episodes": 11420,
+    "training_successes": 7664,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00018748156125,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.840535787455778,
+      "mean_success_seconds": 6.840535787455778,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.38356741118624754,
+      "action_counts": [
+        111,
+        170,
+        1104
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00018796013624999998,
+      "train/entropy_loss": -0.3973027169704437,
+      "train/policy_gradient_loss": -0.0011677144427916833,
+      "train/value_loss": 0.00010688187280071101,
+      "train/approx_kl": 0.0020656315609812737,
+      "train/clip_fraction": 0.024274553571428572,
+      "train/loss": -0.005975821055471897,
+      "train/explained_variance": 0.988366425037384,
+      "train/n_updates": 1175.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1389.7273334001657
+  },
+  {
+    "decisions": 928256,
+    "physics_ticks": 11022510,
+    "simulated_hours": 25.515069444444446,
+    "episodes": 12589,
+    "training_successes": 8817,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0001759967625,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 7.433654985537982,
+      "mean_success_seconds": 7.433654985537982,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.4526710799614529,
+      "action_counts": [
+        148,
+        252,
+        1103
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00017647551749999999,
+      "train/entropy_loss": -0.45548979725156513,
+      "train/policy_gradient_loss": -0.0033538022078573706,
+      "train/value_loss": 5.0652497676700085e-05,
+      "train/approx_kl": 0.0034678552765399218,
+      "train/clip_fraction": 0.034375,
+      "train/loss": -0.012702872045338154,
+      "train/explained_variance": 0.9957009553909302,
+      "train/n_updates": 1295.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1527.705006300006
+  },
+  {
+    "decisions": 1010688,
+    "physics_ticks": 12000044,
+    "simulated_hours": 27.77787962962963,
+    "episodes": 13790,
+    "training_successes": 10014,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.000164999505,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.711790872108308,
+      "mean_success_seconds": 6.711790872108308,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.30971398895895597,
+      "action_counts": [
+        115,
+        157,
+        1087
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.0001654776975,
+      "train/entropy_loss": -0.3079172474997384,
+      "train/policy_gradient_loss": -0.0027456038897590977,
+      "train/value_loss": 3.1530434145159755e-05,
+      "train/approx_kl": 0.00223890645429492,
+      "train/clip_fraction": 0.020368303571428572,
+      "train/loss": -0.0017595093231648207,
+      "train/explained_variance": 0.9967091679573059,
+      "train/n_updates": 1410.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1660.9467834001407
+  },
+  {
+    "decisions": 1096704,
+    "physics_ticks": 13021358,
+    "simulated_hours": 30.142032407407406,
+    "episodes": 14932,
+    "training_successes": 11153,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0001535097225,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 7.341975997095615,
+      "mean_success_seconds": 7.341975997095615,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.3117642199548482,
+      "action_counts": [
+        133,
+        267,
+        1085
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.0001539881175,
+      "train/entropy_loss": -0.31777134197098866,
+      "train/policy_gradient_loss": -0.0036449323408305643,
+      "train/value_loss": 3.273294080697399e-05,
+      "train/approx_kl": 0.0035178475081920624,
+      "train/clip_fraction": 0.027901785714285716,
+      "train/loss": -0.0022186224814504385,
+      "train/explained_variance": 0.997366726398468,
+      "train/n_updates": 1530.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1799.559463800164
+  },
+  {
+    "decisions": 1182720,
+    "physics_ticks": 14041806,
+    "simulated_hours": 32.50418055555556,
+    "episodes": 16143,
+    "training_successes": 12363,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0001420296825,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.9260377248398495,
+      "mean_success_seconds": 6.9260377248398495,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.2443157484865855,
+      "action_counts": [
+        84,
+        262,
+        1056
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.000142507785,
+      "train/entropy_loss": -0.2446280151605606,
+      "train/policy_gradient_loss": -0.00032886053834642684,
+      "train/value_loss": 1.5935369317178682e-05,
+      "train/approx_kl": 0.001264159451238811,
+      "train/clip_fraction": 0.015457589285714286,
+      "train/loss": -0.0014030103338882327,
+      "train/explained_variance": 0.9982651472091675,
+      "train/n_updates": 1650.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 1936.371884800028
+  },
+  {
+    "decisions": 1265152,
+    "physics_ticks": 15019093,
+    "simulated_hours": 34.76641898148148,
+    "episodes": 17339,
+    "training_successes": 13559,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.00013103520375000002,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.389032133591689,
+      "mean_success_seconds": 6.389032133591689,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.1454264219393997,
+      "action_counts": [
+        82,
+        173,
+        1039
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00013151330625,
+      "train/entropy_loss": -0.1567678851740701,
+      "train/policy_gradient_loss": -0.0015191345276044947,
+      "train/value_loss": 8.901349298996918e-06,
+      "train/approx_kl": 0.0016946418909355998,
+      "train/clip_fraction": 0.030189732142857143,
+      "train/loss": -0.0026594584342092276,
+      "train/explained_variance": 0.9989902377128601,
+      "train/n_updates": 1765.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2066.8851226000115
+  },
+  {
+    "decisions": 1351168,
+    "physics_ticks": 16038130,
+    "simulated_hours": 37.12530092592593,
+    "episodes": 18656,
+    "training_successes": 14876,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0001195710375,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.29603801685238,
+      "mean_success_seconds": 6.29603801685238,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.13764525430310198,
+      "action_counts": [
+        50,
+        157,
+        1069
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00012004869000000002,
+      "train/entropy_loss": -0.14542805211884635,
+      "train/policy_gradient_loss": -0.0025322420788662773,
+      "train/value_loss": 9.391171118165533e-06,
+      "train/approx_kl": 0.003416020656004548,
+      "train/clip_fraction": 0.03002232142857143,
+      "train/loss": -0.003473467193543911,
+      "train/explained_variance": 0.9992700815200806,
+      "train/n_updates": 1885.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2204.491735600168
+  },
+  {
+    "decisions": 1433600,
+    "physics_ticks": 17014334,
+    "simulated_hours": 39.38503240740741,
+    "episodes": 19954,
+    "training_successes": 16174,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 0.0001085887425,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.206037869790051,
+      "mean_success_seconds": 6.206037869790051,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.13076758748433065,
+      "action_counts": [
+        56,
+        133,
+        1069
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 0.00010906617,
+      "train/entropy_loss": -0.12426290959119797,
+      "train/policy_gradient_loss": -0.0013880099702094281,
+      "train/value_loss": 3.8011502705817943e-06,
+      "train/approx_kl": 0.0022778217680752277,
+      "train/clip_fraction": 0.017243303571428573,
+      "train/loss": -0.0037871089298278093,
+      "train/explained_variance": 0.999700665473938,
+      "train/n_updates": 2000.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2337.4189347000793
+  },
+  {
+    "decisions": 1519616,
+    "physics_ticks": 18032707,
+    "simulated_hours": 41.74237731481481,
+    "episodes": 21336,
+    "training_successes": 17555,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 9.713204625000002e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.116038236624494,
+      "mean_success_seconds": 6.116038236624494,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.11643379139441681,
+      "action_counts": [
+        50,
+        131,
+        1059
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 9.760924875000003e-05,
+      "train/entropy_loss": -0.11641537398099899,
+      "train/policy_gradient_loss": -0.00038858304199363504,
+      "train/value_loss": 5.646032656971199e-06,
+      "train/approx_kl": 0.001395114348269999,
+      "train/clip_fraction": 0.014453125,
+      "train/loss": -0.0008697775774635375,
+      "train/explained_variance": 0.9994671940803528,
+      "train/n_updates": 2120.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2474.159533200087
+  },
+  {
+    "decisions": 1602048,
+    "physics_ticks": 19008680,
+    "simulated_hours": 44.00157407407407,
+    "episodes": 22657,
+    "training_successes": 18876,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 8.615235000000002e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.119217318072832,
+      "mean_success_seconds": 6.119217318072832,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.1095238001825149,
+      "action_counts": [
+        65,
+        155,
+        1020
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 8.662966500000001e-05,
+      "train/entropy_loss": -0.11159949451684952,
+      "train/policy_gradient_loss": -0.0013461537060460874,
+      "train/value_loss": 6.211178476535549e-06,
+      "train/approx_kl": 0.0013613903429359198,
+      "train/clip_fraction": 0.010323660714285714,
+      "train/loss": -0.005327179096639156,
+      "train/explained_variance": 0.9994845390319824,
+      "train/n_updates": 2235.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2605.8287870001514
+  },
+  {
+    "decisions": 1688064,
+    "physics_ticks": 20027091,
+    "simulated_hours": 46.35900694444444,
+    "episodes": 24041,
+    "training_successes": 20260,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 7.469522624999999e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.161037796258887,
+      "mean_success_seconds": 6.161037796258887,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.13051592749430707,
+      "action_counts": [
+        56,
+        148,
+        1045
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 7.517242875e-05,
+      "train/entropy_loss": -0.13192052564450674,
+      "train/policy_gradient_loss": -0.0010012506108198847,
+      "train/value_loss": 4.2721904005052885e-06,
+      "train/approx_kl": 0.0006243005045689642,
+      "train/clip_fraction": 0.01830357142857143,
+      "train/loss": -0.003365905024111271,
+      "train/explained_variance": 0.9996145367622375,
+      "train/n_updates": 2355.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2740.9235488001723
+  },
+  {
+    "decisions": 1770496,
+    "physics_ticks": 21003015,
+    "simulated_hours": 48.618090277777775,
+    "episodes": 25367,
+    "training_successes": 21586,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 6.371608125000001e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.116037869555372,
+      "mean_success_seconds": 6.116037869555372,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.12625225497270753,
+      "action_counts": [
+        47,
+        159,
+        1034
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 6.419328375000002e-05,
+      "train/entropy_loss": -0.12527767377240318,
+      "train/policy_gradient_loss": -0.0009896800055035522,
+      "train/value_loss": 2.9339658275213357e-06,
+      "train/approx_kl": 0.0023933311458677053,
+      "train/clip_fraction": 0.013616071428571429,
+      "train/loss": -0.0009340460528619587,
+      "train/explained_variance": 0.9997360706329346,
+      "train/n_updates": 2470.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 2872.504209200153
+  },
+  {
+    "decisions": 1856512,
+    "physics_ticks": 22021420,
+    "simulated_hours": 50.97550925925926,
+    "episodes": 26747,
+    "training_successes": 22966,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 5.2259024999999984e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.119217318072832,
+      "mean_success_seconds": 6.119217318072832,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.09674501029127691,
+      "action_counts": [
+        53,
+        170,
+        1017
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 5.273645250000004e-05,
+      "train/entropy_loss": -0.1031397112778255,
+      "train/policy_gradient_loss": -0.001754080570702042,
+      "train/value_loss": 4.918044071798379e-06,
+      "train/approx_kl": 0.0006175301386974752,
+      "train/clip_fraction": 0.009988839285714285,
+      "train/loss": -2.6164485461777076e-05,
+      "train/explained_variance": 0.9995790123939514,
+      "train/n_updates": 2590.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 3007.9857522000093
+  },
+  {
+    "decisions": 1942528,
+    "physics_ticks": 23040080,
+    "simulated_hours": 53.33351851851852,
+    "episodes": 28108,
+    "training_successes": 24323,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 4.0799100000000034e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.386037796845587,
+      "mean_success_seconds": 6.386037796845587,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.10810228615110003,
+      "action_counts": [
+        53,
+        188,
+        1053
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 4.127675250000006e-05,
+      "train/entropy_loss": -0.10869562008551188,
+      "train/policy_gradient_loss": -0.0007719409319439104,
+      "train/value_loss": 2.0123425305687956e-05,
+      "train/approx_kl": 0.0010363535257056355,
+      "train/clip_fraction": 0.010993303571428572,
+      "train/loss": -0.0037857675924897194,
+      "train/explained_variance": 0.9978448152542114,
+      "train/n_updates": 2710.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 3144.1313090000767
+  },
+  {
+    "decisions": 2023602,
+    "physics_ticks": 24000103,
+    "simulated_hours": 55.555793981481486,
+    "episodes": 29396,
+    "training_successes": 25611,
+    "recent_train_success": 1.0,
+    "entropy_coefficient": 0.005000000000000001,
+    "learning_rate": 3.0295728750000023e-05,
+    "validation": {
+      "episodes": 20,
+      "seed": 11000,
+      "mode": "sampled",
+      "successes": 20,
+      "success_rate": 1.0,
+      "spring_landing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "crossing_rate": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_milestones": 3.0,
+      "mean_seconds": 6.206037722962403,
+      "mean_success_seconds": 6.206037722962403,
+      "mean_team_return": 130.0,
+      "failures": {},
+      "mean_entropy": 0.09489489473055104,
+      "action_counts": [
+        72,
+        145,
+        1041
+      ]
+    },
+    "diagnostics": {
+      "train/learning_rate": 3.0773145000000015e-05,
+      "train/entropy_loss": -0.09026127883366176,
+      "train/policy_gradient_loss": -0.001262109586969018,
+      "train/value_loss": 5.180539275378188e-06,
+      "train/approx_kl": 0.0005699055618606508,
+      "train/clip_fraction": 0.007756696428571429,
+      "train/loss": -0.001636384055018425,
+      "train/explained_variance": 0.9995400905609131,
+      "train/n_updates": 2820.0,
+      "train/clip_range": 0.2
+    },
+    "elapsed_seconds": 3273.1430646001827
+  }
+]
